@@ -140,7 +140,3 @@ npm test
 ### Cypress – Mageplaza REST API Blocked by Cloudflare (403 Forbidden)
 
 During execution against the live demo site, all requests to the Magento REST API (`/rest/V1/*`) returned **403 Forbidden**. Investigation confirmed the root cause is **Cloudflare's bot protection**, which intercepts and blocks automated HTTP requests before they reach the Magento backend.
-
-
-- `test-case-report.xlsx` — included in this repository
-- Also attached separately to the assessment submission email
