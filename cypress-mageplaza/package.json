@@ -1,0 +1,16 @@
+{
+  "name": "mageplaza-cypress-tests",
+  "version": "1.0.0",
+  "description": "Cypress API automation for Mageplaza Demo Store - Registration and Login",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --spec \"cypress/e2e/registration.cy.js,cypress/e2e/login.cy.js\"",
+    "cy:run:registration": "cypress run --spec \"cypress/e2e/registration.cy.js\"",
+    "cy:run:login": "cypress run --spec \"cypress/e2e/login.cy.js\"",
+    "cy:run:all": "cypress run --spec \"cypress/e2e/**/*.cy.js\"",
+    "cy:run:headed": "cypress run --headed --no-exit"
+  },
+  "devDependencies": {
+    "cypress": "^14.4.0"
+  }
+}
